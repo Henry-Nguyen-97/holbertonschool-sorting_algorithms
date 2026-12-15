@@ -29,7 +29,7 @@ void selection_sort(int *array, size_t size)
 			if (selected != position)
 			{
 				temp = array[position];
-				array[position = array[selected];
+				array[position] = array[selected];
 				array[selected] = temp;
 				print_array(array, size);
 			}
