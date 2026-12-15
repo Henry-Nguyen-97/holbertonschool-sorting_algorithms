@@ -8,7 +8,7 @@ void selection_sort(int *array, size_t size)
 {
 	size_t position;
 	size_t search;
-	size_t small;
+	size_t selected;
 	int temp;
 
 	if (array == NULL || size < 2)
@@ -17,20 +17,20 @@ void selection_sort(int *array, size_t size)
 	position = 0;
 	while (position < size - 1)
 		{
-			small = position;
+			selected = position;
 			search = position + 1;
 
 			while (search < size)
 				{
-					if (array[search] < array[small])
-						small = search;
+					if (array[search] < array[selected])
+						selected = search;
 					search++;
 				}
-			if (small != position)
+			if (selected != position)
 			{
 				temp = array[position];
-				array[position = array[small];
-				array[small] = temp;
+				array[position = array[selected];
+				array[selected] = temp;
 				print_array(array, size);
 			}
 			position++;
