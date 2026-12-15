@@ -15,9 +15,9 @@ void bubble_sort(int *array, size_t size)
 	int swp;
 
 	if (size < 2)
-		return;
-	swp = 1;
-	i = 0;
+return;
+swp = 1;
+i = 0;
 	while (swp == 1)
 	{
 		swp = 0;
