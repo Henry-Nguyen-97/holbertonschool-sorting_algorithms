@@ -1,8 +1,11 @@
 #include "sort.h"
 /**
- * selection_sort - Sorts an array in ascending order
- * @array: Array to sort
- * @size: Number of elements in the array
+ * selection_sort - Sorts an array of integers in ascending order
+ * using the Selection sort algorithm
+ * @array: The array to be sorted
+ * @size: Number of elements in @array
+ *
+ * Description: Prints the array after each time two elements are swapped
  */
 void selection_sort(int *array, size_t size)
 {
